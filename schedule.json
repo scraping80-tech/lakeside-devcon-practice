@@ -49,8 +49,9 @@
     },
     {
       "title": "Taming Flaky Tests",
-      "slot": "10:00",
-      "room": "Bayview"
+      "slot": "15:00",
+      "room": "Bayview",
+      "speaker": "Dana Okafor"
     }
   ]
 }
