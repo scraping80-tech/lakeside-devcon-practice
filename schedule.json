@@ -1,12 +1,56 @@
 {
-  "rooms": ["Aurora", "Bayview"],
-  "slots": ["09:00", "10:00", "11:00", "14:00", "15:00"],
+  "rooms": [
+    "Aurora",
+    "Bayview"
+  ],
+  "slots": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "14:00",
+    "15:00"
+  ],
   "talks": [
-    {"title": "Opening: Shipping Small", "speaker": "Ruth Ibarra", "slot": "09:00", "room": "Aurora"},
-    {"title": "CSS at Scale", "speaker": "Leo Marsh", "slot": "10:00", "room": "Bayview"},
-    {"title": "Postgres without Fear", "speaker": "Ana Petrescu", "slot": "10:00", "room": "Aurora"},
-    {"title": "Designing Incident Reviews", "speaker": "Sam Whitfield", "slot": "11:00", "room": "Aurora"},
-    {"title": "The Boring Stack", "speaker": "Priya Raman", "slot": "14:00", "room": "Bayview"},
-    {"title": "Closing: What We Unlearned", "speaker": "Ruth Ibarra", "slot": "15:00", "room": "Aurora"}
+    {
+      "title": "Opening: Shipping Small",
+      "speaker": "Ruth Ibarra",
+      "slot": "09:00",
+      "room": "Aurora"
+    },
+    {
+      "title": "CSS at Scale",
+      "speaker": "Leo Marsh",
+      "slot": "10:00",
+      "room": "Bayview"
+    },
+    {
+      "title": "Postgres without Fear",
+      "speaker": "Ana Petrescu",
+      "slot": "10:00",
+      "room": "Aurora"
+    },
+    {
+      "title": "Designing Incident Reviews",
+      "speaker": "Sam Whitfield",
+      "slot": "11:00",
+      "room": "Aurora"
+    },
+    {
+      "title": "The Boring Stack",
+      "speaker": "Priya Raman",
+      "slot": "14:00",
+      "room": "Bayview"
+    },
+    {
+      "title": "Closing: What We Unlearned",
+      "speaker": "Ruth Ibarra",
+      "slot": "15:00",
+      "room": "Aurora"
+    },
+    {
+      "title": "Taming Flaky Tests",
+      "slot": "10:00",
+      "room": "Bayview"
+    }
   ]
 }
